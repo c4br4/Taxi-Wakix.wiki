@@ -26,28 +26,29 @@ Requisitos NÃO Funcionais:
 
 | ID| Requisitos não Funcionais:|
 | ----------- | ----------- |
-| 01| Title |
-| 02| Text |
-| 03| Title |
-| 04| Text |
-| 05| Title |
-| 06| Text |
-| 07| Title |
-| 08| Text |
-| 09| Title |
-| 10| Text |
+| 01| Compatibilidade com dispositivos móveis. |
+| 02| Disponibilidade de tradução para múltiplos idiomas.|
+| 03| Leveza do sistema em termos de consumo de recursos.|
+| 04| Acessibilidade para pessoas com deficiência.|
+| 05| Capacidade de suportar 100 requisições por minuto.|
+| 06| Desenvolvimento utilizando a linguagem Java.|
+| 07| Utilização de um banco de dados para armazenamento de informações de motoristas e carros. |
+| 08| Interface amigável e intuitiva para os usuários.|
+| 09| Tempo de resposta máximo de 2 segundos para qualquer ação do usuário.|
+| 10| Hospedagem em um servidor seguro para garantir a proteção dos dados.|
+
 REGRA DE NEGOCIOS:
 
 
 | ID| Regra de Negócios |
 | ----------- | ----------- |
-| 01| Title |
-| 02| Text |
-| 03| Title |
-| 04| Text |
-| 05| Title |
-| 06| Text |
-| 07| Title |
-| 08| Text |
-| 09| Title |
-| 10| Text |
+| 01| Promoções em dias comemorativos.|
+| 02| Verificação do perfil do cliente em nosso banco de dados.|
+| 03| Exigência de CPF válido para realizar uma corrida de táxi.|
+| 04| Atualização de dados cadastrais pelos clientes apenas pelo próprio cliente.|
+| 05| Verificação das avaliações dos usuários para garantir autenticidade e precisão das informações.|
+| 06| Feedback construtivo para os motoristas com base nas avaliações dos usuários.|
+| 07| Motoristas que não atingirem uma pontuação mínima estabelecida serão submetidos a treinamento adicional.|
+| 08| Garantia da segurança dos dados dos clientes utilizando criptografia para proteger informações sensíveis, como números de cartão de crédito e dados pessoais.|
+| 09| Implementação de um sistema de feedback para os passageiros avaliarem a qualidade do serviço prestado pelos motoristas, com a possibilidade de fornecer comentários adicionais para um feedback detalhado|
+| 10| O sistema deve ser capaz de verificar automaticamente as informações do perfil do cliente no momento da solicitação da corrida|
