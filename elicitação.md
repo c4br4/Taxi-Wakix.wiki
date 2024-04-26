@@ -1,6 +1,9 @@
 PAGINA PARA EXPLICAR O PORQUER ESCOLHEMOS INTREVISTA PARA FAZER A ELICITAÇÃO 
 
-| Syntax | Description |
-| ----------- | ----------- |
-| Header | Title |
-| Paragraph | Text |
+ ```
+  {
+    "firstName": "John",
+    "lastName": "Smith",
+    "age": 25
+  }
+  ```
