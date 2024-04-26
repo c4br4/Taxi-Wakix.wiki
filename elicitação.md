@@ -1,3 +1,3 @@
 PAGINA PARA EXPLICAR O PORQUER ESCOLHEMOS INTREVISTA PARA FAZER A ELICITAÇÃO 
 
-![alt text](https://github.com/c4br4/Taxi-Wakix/blob/main/290db318026cf9d2f2bb3b9c817b06c127a873b4r1-300-300_00.gif)
+![alt text](https://github.com/c4br4/Taxi-Wakix/blob/main/Desktop%20-%201%20(1).png)
