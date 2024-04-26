@@ -17,30 +17,30 @@ Requisitos Funcionais:
 Requisitos NÃO Funcionais:
 
 
-| ID| Requisitos não Funcionais:|
-| ----------- | ----------- |
-| 01| Compatibilidade com dispositivos móveis. |
-| 02| Disponibilidade de tradução para múltiplos idiomas.|
-| 03| Leveza do sistema em termos de consumo de recursos.|
-| 04| Acessibilidade para pessoas com deficiência.|
-| 05| Capacidade de suportar 100 requisições por minuto.|
-| 06| Desenvolvimento utilizando a linguagem Java.|
-| 07| Utilização de um banco de dados para armazenamento de informações de motoristas e carros. |
-| 08| Interface amigável e intuitiva para os usuários.|
-| 09| Tempo de resposta máximo de 2 segundos para qualquer ação do usuário.|
-| 10| Hospedagem em um servidor seguro para garantir a proteção dos dados.|
+| ID| Regra de Negócios | Prioridades|
+| ----------- | ----------- |  -----------|
+| 01| Compatibilidade com dispositivos móveis. |  AAAAAA|
+| 02| Disponibilidade de tradução para múltiplos idiomas.| AAAAAA|
+| 03| Leveza do sistema em termos de consumo de recursos.| AAAAAA|
+| 04| Acessibilidade para pessoas com deficiência.| AAAAAA|
+| 05| Capacidade de suportar 100 requisições por minuto.| AAAAAA|
+| 06| Desenvolvimento utilizando a linguagem Java.| AAAAAA|
+| 07| Utilização de um banco de dados para armazenamento de informações de motoristas e carros. | AAAAAA|
+| 08| Interface amigável e intuitiva para os usuários.| AAAAAA|
+| 09| Tempo de resposta máximo de 2 segundos para qualquer ação do usuário.| AAAAAA|
+| 10| Hospedagem em um servidor seguro para garantir a proteção dos dados.| AAAAAA|
 
 REGRA DE NEGOCIOS:
 
 
-| ID| Regra de Negócios |
-| ----------- | ----------- |
-| 01| Promoções em dias comemorativos.|
-| 02| Verificação do perfil do cliente em nosso banco de dados.|
-| 03| Exigência de CPF válido para realizar uma corrida de táxi.|
-| 04| Atualização de dados cadastrais pelos clientes apenas pelo próprio cliente.|
-| 05| Feedback construtivo para os motoristas com base nas avaliações dos usuários.|
-| 06| Motoristas que não atingirem uma pontuação mínima estabelecida serão submetidos a treinamento adicional.|
-| 07| O sistema deve ser capaz de verificar automaticamente as informações do perfil do cliente no momento da solicitação da corrida|
-| 08| Permitir pagamentos em dinheiro, cartão e conta digital|
+| ID| Regra de Negócios | Prioridades|
+| ----------- | ----------- |  -----------|
+| 01| Promoções em dias comemorativos.| AAAAAA|
+| 02| Verificação do perfil do cliente em nosso banco de dados.| AAAAAA|
+| 03| Exigência de CPF válido para realizar uma corrida de táxi.| AAAAAA|
+| 04| Atualização de dados cadastrais pelos clientes apenas pelo próprio cliente.| AAAAAA|
+| 05| Feedback construtivo para os motoristas com base nas avaliações dos usuários.| AAAAAA|
+| 06| Motoristas que não atingirem uma pontuação mínima estabelecida serão submetidos a treinamento adicional.| AAAAAA|
+| 07| O sistema deve ser capaz de verificar automaticamente as informações do perfil do cliente no momento da solicitação da corrida| AAAAAA|
+| 08| Permitir pagamentos em dinheiro, cartão e conta digital| AAAAAA|
 
