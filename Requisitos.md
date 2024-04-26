@@ -1,19 +1,18 @@
 Requisitos Funcionais:
 
-
-| ID| Requisitos Funcionais: |
-| ----------- | ----------- |
-| 01| O aplicativo deve solicitar permissão de localização|
-| 02| Garantia da segurança dos dados dos clientes utilizando criptografia para proteger informações sensíveis, como números de cartão de crédito e dados pessoais.|
-| 03| Implementação de um sistema de feedback para os passageiros avaliarem a qualidade do serviço prestado pelos motoristas, com a possibilidade de fornecer comentários adicionais para um feedback detalhado|
-| 04| Exibir os motoristas próximos ao usuário.|
-| 05| Implementar um chat de mensagens entre motorista e passageiro.|
-| 06| Inclui uma função chamada de emergência.|
-| 07| Oferecer acompanhamento da corrida em tempo real.|
-| 08| Apresentar no aplicativo a cor, placa do carro e nome do motorista com foto.|
-| 09| Ter a capacidade de adicionar paradas durante a viagem.|
-| 10| Incluir um sistema de avaliações com notas ou estrelas para motoristas e passageiros.|
-| 11| Calcular automaticamente o valor da viagem com base nos dados fornecidos.|
+| ID| Regra de Negócios | Prioridades|
+| ----------- | ----------- |  -----------|
+| 01| O aplicativo deve solicitar permissão de localização| AAAAAA|
+| 02| Garantia da segurança dos dados dos clientes utilizando criptografia para proteger informações sensíveis, como números de cartão de crédito e dados pessoais.| AAAAAA|
+| 03| Implementação de um sistema de feedback para os passageiros avaliarem a qualidade do serviço prestado pelos motoristas, com a possibilidade de fornecer comentários adicionais para um feedback detalhado| AAAAAA|
+| 04| Exibir os motoristas próximos ao usuário.| AAAAAA|
+| 05| Implementar um chat de mensagens entre motorista e passageiro.| AAAAAA|
+| 06| Inclui uma função chamada de emergência.| AAAAAA|
+| 07| Oferecer acompanhamento da corrida em tempo real.| AAAAAA|
+| 08| Apresentar no aplicativo a cor, placa do carro e nome do motorista com foto.| AAAAAA|
+| 09| Ter a capacidade de adicionar paradas durante a viagem.| AAAAAA|
+| 10| Incluir um sistema de avaliações com notas ou estrelas para motoristas e passageiros.| AAAAAA|
+| 11| Calcular automaticamente o valor da viagem com base nos dados fornecidos.| AAAAAA|
 
 Requisitos NÃO Funcionais:
 
@@ -45,5 +44,3 @@ REGRA DE NEGOCIOS:
 | 07| O sistema deve ser capaz de verificar automaticamente as informações do perfil do cliente no momento da solicitação da corrida|
 | 08| Permitir pagamentos em dinheiro, cartão e conta digital|
 
-| ID| Regra de Negócios | Prioridades|
-| ----------- | ----------- |  -----------|
