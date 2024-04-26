@@ -45,4 +45,4 @@ REGRA DE NEGOCIOS:
 | 07| O sistema deve ser capaz de verificar automaticamente as informações do perfil do cliente no momento da solicitação da corrida|
 | 08| Permitir pagamentos em dinheiro, cartão e conta digital|
 
-| ID| Requisitos Funcionais: | |Prioridade |
+| ID| Requisitos Funcionais: |Prioridade |
