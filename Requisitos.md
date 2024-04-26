@@ -2,9 +2,9 @@ Requisitos Funcionais:
 
 | ID| Regra de Negócios | Prioridades|
 | ----------- | ----------- |  -----------|
-| 01| O aplicativo deve solicitar permissão de localização| AAAAAA|
-| 02| Garantia da segurança dos dados dos clientes utilizando criptografia para proteger informações sensíveis, como números de cartão de crédito e dados pessoais.| AAAAAA|
-| 03| Implementação de um sistema de feedback para os passageiros avaliarem a qualidade do serviço prestado pelos motoristas, com a possibilidade de fornecer comentários adicionais para um feedback detalhado| AAAAAA|
+| 01| O aplicativo deve solicitar permissão de localização| essencial|
+| 02| Garantia da segurança dos dados dos clientes utilizando criptografia para proteger informações sensíveis, como números de cartão de crédito e dados pessoais.| desejável|
+| 03| Implementação de um sistema de feedback para os passageiros avaliarem a qualidade do serviço prestado pelos motoristas, com a possibilidade de fornecer comentários adicionais para um feedback detalhado| opcional|
 | 04| Exibir os motoristas próximos ao usuário.| AAAAAA|
 | 05| Implementar um chat de mensagens entre motorista e passageiro.| AAAAAA|
 | 06| Inclui uma função chamada de emergência.| AAAAAA|
