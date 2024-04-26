@@ -4,6 +4,8 @@ Requisitos Funcionais:
 | ID| Requisitos Funcionais: |
 | ----------- | ----------- |
 | 01| O aplicativo deve solicitar permissão de localização|
+| 08| Garantia da segurança dos dados dos clientes utilizando criptografia para proteger informações sensíveis, como números de cartão de crédito e dados pessoais.|
+| 09| Implementação de um sistema de feedback para os passageiros avaliarem a qualidade do serviço prestado pelos motoristas, com a possibilidade de fornecer comentários adicionais para um feedback detalhado|
 | 03| Exibir os motoristas próximos ao usuário.|
 | 04| Implementar um chat de mensagens entre motorista e passageiro.|
 | 05| Inclui uma função chamada de emergência.|
@@ -41,7 +43,5 @@ REGRA DE NEGOCIOS:
 | 05| Verificação das avaliações dos usuários para garantir autenticidade e precisão das informações.|
 | 06| Feedback construtivo para os motoristas com base nas avaliações dos usuários.|
 | 07| Motoristas que não atingirem uma pontuação mínima estabelecida serão submetidos a treinamento adicional.|
-| 08| Garantia da segurança dos dados dos clientes utilizando criptografia para proteger informações sensíveis, como números de cartão de crédito e dados pessoais.|
-| 09| Implementação de um sistema de feedback para os passageiros avaliarem a qualidade do serviço prestado pelos motoristas, com a possibilidade de fornecer comentários adicionais para um feedback detalhado|
 | 10| O sistema deve ser capaz de verificar automaticamente as informações do perfil do cliente no momento da solicitação da corrida|
 | 02| Permitir pagamentos em dinheiro, cartão e conta digital|
