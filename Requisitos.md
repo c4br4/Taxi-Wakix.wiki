@@ -40,8 +40,7 @@ REGRA DE NEGOCIOS:
 | 02| Verificação do perfil do cliente em nosso banco de dados.|
 | 03| Exigência de CPF válido para realizar uma corrida de táxi.|
 | 04| Atualização de dados cadastrais pelos clientes apenas pelo próprio cliente.|
-| 05| Verificação das avaliações dos usuários para garantir autenticidade e precisão das informações.|
-| 06| Feedback construtivo para os motoristas com base nas avaliações dos usuários.|
-| 07| Motoristas que não atingirem uma pontuação mínima estabelecida serão submetidos a treinamento adicional.|
-| 08| O sistema deve ser capaz de verificar automaticamente as informações do perfil do cliente no momento da solicitação da corrida|
-| 09| Permitir pagamentos em dinheiro, cartão e conta digital|
+| 05| Feedback construtivo para os motoristas com base nas avaliações dos usuários.|
+| 06| Motoristas que não atingirem uma pontuação mínima estabelecida serão submetidos a treinamento adicional.|
+| 07| O sistema deve ser capaz de verificar automaticamente as informações do perfil do cliente no momento da solicitação da corrida|
+| 08| Permitir pagamentos em dinheiro, cartão e conta digital|
