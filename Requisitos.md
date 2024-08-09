@@ -17,7 +17,7 @@ Requisitos Funcionais:
 Requisitos NÃO Funcionais:
 
 
-| ID| Regra de Negócios | Prioridades|
+| ID| descriçãos | Prioridades|
 | ----------- | ----------- |  -----------|
 | 01| Compatibilidade com dispositivos móveis. |  AAAAAA|
 | 02| Disponibilidade de tradução para múltiplos idiomas.| AAAAAA|
@@ -33,7 +33,7 @@ Requisitos NÃO Funcionais:
 REGRA DE NEGOCIOS:
 
 
-| ID| Regra de Negócios | Prioridades|
+| ID| descrição| Prioridades|
 | ----------- | ----------- |  -----------|
 | 01| Promoções em dias comemorativos.| AAAAAA|
 | 02| Verificação do perfil do cliente em nosso banco de dados.| AAAAAA|
