@@ -1,6 +1,6 @@
 Requisitos Funcionais:
 
-| ID| Regra de Negócios | Prioridades|
+| ID| descrição| Prioridades|
 | ----------- | ----------- |  -----------|
 | 01| O aplicativo deve solicitar permissão de localização| essencial|
 | 02| Garantia da segurança dos dados dos clientes utilizando criptografia para proteger informações sensíveis, como números de cartão de crédito e dados pessoais.| desejável|
