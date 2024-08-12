@@ -1,10 +1,11 @@
 ### Taxi-Wakix Wiki
+
 Bem-vindo à Wiki do Taxi-Wakix! Esta plataforma serve como o repositório de informações e documentação sobre o desenvolvimento, uso e colaboração no aplicativo Taxi-Wakix.
 
-Sobre o Taxi-Wakix
+## Sobre o Taxi-Wakix
 O Taxi-Wakix é um aplicativo de viagens de táxi projetado para proporcionar uma experiência de transporte mais conveniente e eficiente. Ele permite que os usuários solicitem e gerenciem suas viagens diretamente pelo smartphone, oferecendo uma solução moderna para as necessidades de mobilidade urbana.
 
-Documentação
+## Documentação
 Navegue pelos links abaixo para acessar a documentação completa:
 
 [Visão Geral do Projeto](https://github.com/c4br4/Taxi-Wakix/wiki/Home/_edit#)
