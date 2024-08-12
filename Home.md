@@ -23,8 +23,12 @@ Interessado em contribuir com o Taxi-Wakix? Leia o [CONTRIBUTING.md](https://git
 Este projeto foi desenvolvido por:
 
 Breno Pedrozo de Medeiros
+
 Gabriel Souza dos Santos
+
 Ruan Carlos Dos Santos de Oliveira
+
 Matheus Ribeiro Pites de Liz
+
 Licença
 Este projeto está licenciado sob a Panelinha APP's. Consulte o arquivo [LICENSE.md](https://github.com/c4br4/Taxi-Wakix/wiki/Home/_edit#) para mais detalhes.
