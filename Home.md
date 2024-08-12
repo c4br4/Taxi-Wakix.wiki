@@ -5,19 +5,11 @@ Bem-vindo à Wiki do Taxi-Wakix! Esta plataforma serve como o repositório de in
 ## Sobre o Taxi-Wakix
 O Taxi-Wakix é um aplicativo de viagens de táxi projetado para proporcionar uma experiência de transporte mais conveniente e eficiente. Ele permite que os usuários solicitem e gerenciem suas viagens diretamente pelo smartphone, oferecendo uma solução moderna para as necessidades de mobilidade urbana.
 
-## Documentação
-Navegue pelos links abaixo para acessar a documentação completa:
 
-[Visão Geral do Projeto](https://github.com/c4br4/Taxi-Wakix/wiki/Home/_edit#)
-[Instalação e Configuração](https://github.com/c4br4/Taxi-Wakix/wiki/Home/_edit#)
-[Guia de Uso](https://github.com/c4br4/Taxi-Wakix/wiki/Home/_edit#)
-[Colaborando no Projeto](https://github.com/c4br4/Taxi-Wakix/wiki/Home/_edit#)
-[Implantação em Produção](https://github.com/c4br4/Taxi-Wakix/wiki/Home/_edit#)
-[Licença](https://github.com/c4br4/Taxi-Wakix/wiki/Home/_edit#)
-Começando
+## Começando
 Para iniciar com o Taxi-Wakix em sua máquina local, siga as instruções fornecidas na [seção de pré-requisitos](https://github.com/c4br4/Taxi-Wakix/wiki/Home/_edit#) e veja como configurar o ambiente de desenvolvimento.
 
-Tecnologias Utilizadas
+## Tecnologias Utilizadas
 O Taxi-Wakix foi construído com as seguintes tecnologias:
 
 Android Studio - IDE de desenvolvimento para Android
@@ -27,7 +19,7 @@ Firebase - Para autenticação de usuários, armazenamento e análise de dados
 Colaboração
 Interessado em contribuir com o Taxi-Wakix? Leia o [CONTRIBUTING.md](https://github.com/c4br4/Taxi-Wakix/wiki/Home/_edit#) para saber como você pode ajudar a melhorar o projeto.
 
-Autores
+## Autores
 Este projeto foi desenvolvido por:
 
 Breno Pedrozo de Medeiros
