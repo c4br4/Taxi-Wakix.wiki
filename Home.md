@@ -1,4 +1,4 @@
-Taxi-Wakix Wiki
+### Taxi-Wakix Wiki
 Bem-vindo à Wiki do Taxi-Wakix! Esta plataforma serve como o repositório de informações e documentação sobre o desenvolvimento, uso e colaboração no aplicativo Taxi-Wakix.
 
 Sobre o Taxi-Wakix
