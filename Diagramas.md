@@ -1,1 +1,6 @@
-bvghvgfh
+Diagrama de Casos de Uso para Aplicativo de Táxi
+
+Este diagrama de casos de uso ilustra as interações principais entre o Passageiro e o sistema do aplicativo de táxi. O Passageiro pode realizar várias ações, como Solicitar Corrida, Chamada de Emergência, Receber Promoções, e Atualizar Perfil. O caso de uso central, Solicitar Corrida, inclui diversas funcionalidades adicionais que são obrigatoriamente executadas como parte do processo, indicadas pela relação <<include>>. Isso inclui verificar a localização do passageiro, exibir motoristas próximos, processar o pagamento, adicionar paradas durante a viagem, e oferecer o acompanhamento em tempo real da corrida. Após o término da corrida, o passageiro pode fornecer feedback e avaliação para o motorista, representado por uma relação <<extend>>, que é acionada após a conclusão da corrida.
+
+Este diagrama também destaca que certas ações, como a Solicitação de Permissão de Localização, são necessárias para que o processo de solicitação de corrida ocorra, evidenciando a importância de cada etapa para o fluxo de trabalho eficiente do aplicativo.
+![UseCase Diagram0](https://github.com/user-attachments/assets/71d82d09-469a-464f-89b7-8321da8a4b6d)
