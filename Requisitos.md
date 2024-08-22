@@ -19,6 +19,7 @@ Aqui está uma versão revisada e organizada da sua página de requisitos do sis
 | 09  | Permitir adicionar paradas durante a viagem. | Essencial |
 | 10  | Incluir um sistema de avaliações com notas ou estrelas para motoristas e passageiros. | Essencial |
 | 11  | Calcular automaticamente o valor da viagem com base nos dados fornecidos. | Essencial |
+| 12  | Permitir agendar corridas. | Essencial |
 
 ## Requisitos Não Funcionais
 
