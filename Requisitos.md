@@ -48,6 +48,4 @@ Aqui está uma versão revisada e organizada da sua página de requisitos do sis
 | 07  | O sistema deve ser capaz de verificar automaticamente as informações do perfil do cliente no momento da solicitação da corrida. | Essencial |
 | 08  | Permitir pagamentos em dinheiro, cartão e conta digital. | Essencial |
 
----
 
-Fiz algumas correções nas prioridades e na organização geral. Certifique-se de que as prioridades estejam corretas de acordo com as necessidades do projeto. Se precisar de mais alguma alteração, estou aqui para ajudar!
