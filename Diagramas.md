@@ -1,4 +1,4 @@
-### Diagrama de Casos de Uso para Aplicativo de Táxi
+### Diagrama de Casos de Uso para Aplicativo de Táxi-waxi
 
 Este diagrama de casos de uso demonstra as interações essenciais entre o **Passageiro **e o sistema do aplicativo de táxi. As principais ações disponíveis para o passageiro incluem ****Solicitar Corrida**, Chamada de Emergência, Receber Promoções e Atualizar Perfil.**
 
