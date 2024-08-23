@@ -8,7 +8,7 @@ Assuntos discutidos:
 Objetivo do projeto: Desenvolver um aplicativo de táxi que seja fácil de usar e ofereça uma experiência de usuário intuitiva.
 Funcionalidades principais: Cadastro de usuários, localização em tempo real, ver motoristas próximos, visualizar informações de motoristas, adicionar paradas, chat com o motorista e avaliação de motorista/passageiro
 Cronograma: Prazo estimado de 1 mês para entrega
-Próximos passos: Pedro começará o design das telas principais; Maria e Ana vão preparar o ambiente de desenvolvimento.
+Próximos passos: Breno começará o design das telas principais; Matheus e Gabriel vão preparar o ambiente de desenvolvimento.
 
 ## Reunião 2: Revisão de Design
 
