@@ -27,7 +27,8 @@ Progresso: Gabriel apresentou o progresso do backend, com a API de cadastro e lo
 Desafios: Dificuldades encontradas na integração da API de pagamento; foi decidido que Matheus ajudará com a busca de soluções.
 Testes iniciais: Ruan começará a criar os primeiros testes unitários para garantir a estabilidade das APIs.
 Próximos passos: Focar na integração da API de pagamento e continuar os testes.
-Reunião 4: Testes e Ajustes Finais
+
+## Reunião 4: Testes e Ajustes Finais
 Data: 15/08/2024
 Participantes: Matheus, Gabriel, Breno e Ruan
 Assuntos discutidos:
