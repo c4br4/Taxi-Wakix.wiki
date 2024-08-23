@@ -1,7 +1,7 @@
-## ## # Reunião 1: Planejamento Inicial
+## # Reunião 1: Planejamento Inicial
 ## Data: 01/07/2024
 ## Participantes: Matheus (Gerente de Projeto), Gabriel (Desenvolvedor), Breno (Designer), Ruan (Testador)
-Assuntos discutidos:
+## Assuntos discutidos:
 
 Objetivo do projeto: Desenvolver um aplicativo de táxi que seja fácil de usar e ofereça uma experiência de usuário intuitiva.
 Funcionalidades principais: Cadastro de usuários, localização em tempo real, ver motoristas próximos, visualizar informações de motoristas, adicionar paradas, chat com o motorista e avaliação de motorista/passageiro
