@@ -1,1 +1,1 @@
-_Este documento faz parte da wiki do projeto Taxi-Wakix. Para mais informações, visite nosso [repositório no GitHub](https://github.com/c4br4/Taxi-Wakix)._
+_Este documento faz parte da wiki do projeto Taxi-Waxi. Para mais informações, visite nosso [repositório no GitHub](https://github.com/c4br4/Taxi-Wakix)._
