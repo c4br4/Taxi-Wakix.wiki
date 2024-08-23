@@ -22,4 +22,4 @@ Objetivo
 O objetivo deste protótipo é apresentar uma solução eficiente para as necessidades de mobilidade urbana, focada em praticidade e segurança.
 
 
-https://www.figma.com/design/xHbB8oZB05PQE5KDyYRqAS/Untitled?node-id=0-1&m=dev&t=Ck56s5iKlUkMsxQA-1
+https://www.figma.com/design/xHbB8oZB05PQE5KDyYRqAS/Untitled?node-id=0-1&m=dev&t=B8pFX2DwglX7JBuH-1
