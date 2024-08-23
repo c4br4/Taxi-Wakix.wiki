@@ -1,2 +1,3 @@
-Escolhemos a entrevista como forma de elicitação porque é a forma mais eficiente e prática de coletarmos dados do usuário, já que se existir alguma duvida ou ambiguidade na resposta o analista pode pedir imediatamente um melhor esclarecimento do cliente, além de também coletar informações muito detalhadas, como opniões, expectativas e preocupações usuário.
+### Justificativa para Escolha da Entrevista como Técnica de Elicitação
 
+Optamos pela entrevista como técnica de elicitação por ser uma das formas mais eficientes e práticas de coletar dados do usuário. Essa abordagem permite que, caso haja dúvidas ou ambiguidades nas respostas, o analista possa imediatamente solicitar esclarecimentos adicionais ao cliente. Além disso, a entrevista possibilita a coleta de informações detalhadas, como opiniões, expectativas e preocupações do usuário.
