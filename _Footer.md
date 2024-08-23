@@ -11,8 +11,11 @@ Cronograma: Prazo estimado de 1 mês para entrega
 Próximos passos: Pedro começará o design das telas principais; Maria e Ana vão preparar o ambiente de desenvolvimento.
 
 ## Reunião 2: Revisão de Design
+
 Data: 15/07/2024
+
 Participantes: Matheus, Gabriel, Breno e Ruan
+
 Assuntos discutidos:
 
 Apresentação das telas: Breno apresentou os primeiros esboços das telas iniciais (login, cadastro, mapa principal, solicitação de corrida).
