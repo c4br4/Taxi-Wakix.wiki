@@ -1,5 +1,6 @@
 ## # Reunião 1: Planejamento Inicial
 Data: 01/07/2024
+
 Participantes: Matheus (Gerente de Projeto), Gabriel (Desenvolvedor), Breno (Designer), Ruan (Testador)
 Assuntos discutidos:
 
