@@ -1,4 +1,4 @@
-### ## Justificativa para Escolha do Processo de Desenvolvimento em Cascata
+### Justificativa para Escolha do Processo de Desenvolvimento em Cascata
 
 Optamos pelo modelo de desenvolvimento em cascata, que consiste em uma abordagem linear onde o fluxo de trabalho é organizado de forma sequencial. Nesse modelo, cada atividade depende da conclusão da anterior para avançar para o próximo estágio de produção.
 
