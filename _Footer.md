@@ -2,6 +2,7 @@
 Data: 01/07/2024
 
 Participantes: Matheus (Gerente de Projeto), Gabriel (Desenvolvedor), Breno (Designer), Ruan (Testador)
+
 Assuntos discutidos:
 
 Objetivo do projeto: Desenvolver um aplicativo de táxi que seja fácil de usar e ofereça uma experiência de usuário intuitiva.
@@ -20,8 +21,11 @@ Decisão: As alterações sugeridas serão implementadas por Breno, com um prazo
 Próximos passos: Após a revisão do design, Gabriel iniciará a implementação do backend.
 
 ## Reunião 3: Desenvolvimento do Backend
+
 Data: 29/07/2024
+
 Participantes: Matheus, Gabriel e Ruan
+
 Assuntos discutidos:
 
 Progresso: Gabriel apresentou o progresso do backend, com a API de cadastro e login funcionando.
@@ -30,8 +34,11 @@ Testes iniciais: Ruan começará a criar os primeiros testes unitários para gar
 Próximos passos: Focar na integração da API de pagamento e continuar os testes.
 
 ## Reunião 4: Testes e Ajustes Finais
+
 Data: 15/08/2024
+
 Participantes: Matheus, Gabriel, Breno e Ruan
+
 Assuntos discutidos:
 
 Feedback dos testes: Ruan reportou bugs encontrados na funcionalidade de cálculo de tarifa e problemas de performance no carregamento do mapa.
