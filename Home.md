@@ -7,7 +7,7 @@ O Taxi-Waxi é um aplicativo de viagens de táxi projetado para proporcionar uma
 
 
 ## Começando
-Para iniciar com o Taxi-Waxi em sua máquina local, siga as instruções fornecidas na [seção de pré-requisitos](https://github.com/c4br4/Taxi-Waxi/wiki/Home/_edit#) e veja como configurar o ambiente de desenvolvimento.
+Para iniciar com o Taxi-Waxi em sua máquina local, siga as instruções fornecidas na [seção de pré-requisitos](https://github.com/c4br4/Taxi-Wakix/wiki/Home/_edit#) e veja como configurar o ambiente de desenvolvimento.
 
 ## Tecnologias Utilizadas
 O Taxi-Waxi foi construído com as seguintes tecnologias:
@@ -17,7 +17,7 @@ Java - Linguagem de programação principal
 Google Maps API - Para integração de mapas e localização
 Firebase - Para autenticação de usuários, armazenamento e análise de dados
 Colaboração
-Interessado em contribuir com o Taxi-Waxi? Leia o [CONTRIBUTING.md](https://github.com/c4br4/Taxi-Waxi/wiki/Home/_edit#) para saber como você pode ajudar a melhorar o projeto.
+Interessado em contribuir com o Taxi-Waxi? Leia o [CONTRIBUTING.md](https://github.com/c4br4/Taxi-Wakix/wiki/Home/_edit#) para saber como você pode ajudar a melhorar o projeto.
 
 ## Autores
 Este projeto foi desenvolvido por:
