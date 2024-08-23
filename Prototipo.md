@@ -1,7 +1,7 @@
 
-### Taxi-Wakix - Protótipo
+### Taxi-Waxi - Protótipo
 ## Descrição
-O Taxi-Wakix é um aplicativo de viagens de táxi criado para tornar o transporte urbano mais simples e acessível. Com o Taxi-Wakix, os usuários podem solicitar corridas de táxi diretamente pelo smartphone, acompanhar a chegada do motorista em tempo real e gerenciar todas as suas viagens de forma prática e rápida.
+O Taxi-Waxi é um aplicativo de viagens de táxi criado para tornar o transporte urbano mais simples e acessível. Com o Taxi-Waxi, os usuários podem solicitar corridas de táxi diretamente pelo smartphone, acompanhar a chegada do motorista em tempo real e gerenciar todas as suas viagens de forma prática e rápida.
 
 ## Funcionalidades Básicas
 * Solicitação de Corridas: Escolha seu ponto de partida e destino, e solicite um táxi com poucos toques.
